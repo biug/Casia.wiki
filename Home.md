@@ -23,6 +23,7 @@ We focus on later stage, build *sunken colony* to prevent opponent's rushing, at
 Our strategy is *lurker rush*: hatch *lurkers* as soon as possible, meanwhile, use *zerglings* and *sunken colony* to protect base.
 
 **Casia MetaType**
+
 Now MetaType can have *condition* as second parameter in constructor, condition is a string, we have following conditions:
 * *\<num\>G* means we can't create unit until we have \<num\> Gas
 * *\<num\>M* means we can't create unit until we have \<num\> Mineral. e.g. *(Hatchery, "300M") means after we have 300 minerals we can build a hatchery
