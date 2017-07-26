@@ -21,3 +21,12 @@ We focus on later stage, build *sunken colony* to prevent opponent's rushing, at
 
 **Casia vs Terran**  
 Our strategy is *lurker rush*: hatch *lurkers* as soon as possible, meanwhile, use *zerglings* and *sunken colony* to protect base.
+
+**Casia MetaType**
+Now MetaType can have *condition* as second parameter in constructor, condition is a string, we have following conditions:
+* *\<num\>G* means we can't create unit until we have \<num\> Gas
+* *\<num\>M* means we can't create unit until we have \<num\> Mineral. e.g. *(Hatchery, "300M") means after we have 300 minerals we can build a hatchery
+* *Main* means we should build this in main base, usually used for hatchery
+* *Cancel* means we should cancel this unit, usually used for gas trick
+* *\<num\>%\<unit\>* means we can't create until the \<unit\> has been completed by \<num\>%. e.g. *(Hydralisk_Den, "50%Lair")*
+* *\<num\>\<unit\>* means we can't create until we have \<num\> \<unit\>s. e.g. *(Zergling, "3Larva")*
